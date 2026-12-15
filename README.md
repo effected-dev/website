@@ -15,4 +15,5 @@ pnpm run build
 Pull requests are checked by [`silk.yml`](.github/workflows/silk.yml), which runs
 [savvy-web/silk-action](https://github.com/savvy-web/silk-action) two ways: with an inline plan (the required
 Silk checks), and with the plan the Savvy Web bot builds from this repository's recipe and dispatches (Silk plan).
+The bot also shows one check per operation in that plan.
 Commits are conventional and signed off ([DCO](DCO)). See [CONTRIBUTING.md](CONTRIBUTING.md).

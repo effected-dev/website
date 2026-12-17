@@ -9,6 +9,7 @@ Thank you for your interest in contributing.
   The `commit-msg` hook checks them locally.
 - Sign off every commit (`git commit -s`) to certify the [Developer Certificate of Origin](DCO).
 - Run `pnpm install` first; it installs the git hooks.
+- When a check fails, its summary names the operation that failed; open the run only for the full log.
 
 By contributing you agree that your contributions are licensed under the [MIT License](LICENSE)
 and that you follow the [Code of Conduct](CODE_OF_CONDUCT.md).

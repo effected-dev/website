@@ -7,6 +7,7 @@ Thank you for your interest in contributing.
   title, the DCO sign-off, markdown lint and Biome, plus this repository's own checks.
 - Write commit messages as [Conventional Commits](https://www.conventionalcommits.org/).
   The `commit-msg` hook checks them locally.
+- Give the pull request a conventional title too: the merge queue squashes it into the commit that lands.
 - Sign off every commit (`git commit -s`) to certify the [Developer Certificate of Origin](DCO).
 - Run `pnpm install` first; it installs the git hooks.
 
